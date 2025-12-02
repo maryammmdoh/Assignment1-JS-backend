@@ -247,6 +247,35 @@
 // const wordsArray = str.split(" ");
 // console.log(wordsArray);
 
+// Alternative solution without using the split method with functions:
+
+// function splitWords(str) {
+//   let words = [];
+//   let currentWord = "";
+//   let index = 0;
+
+//   for (let i = 0; i < str.length; i++) {
+//     let ch = str[i];
+
+//     if (ch === " ") {
+//       if (currentWord.length > 0) {
+//         words[index] = currentWord;
+//         index++;
+//         currentWord = "";
+//       }
+//     } else {
+//       currentWord += ch;
+//     }
+//   }
+
+//   if (currentWord.length > 0) {
+//     words[index] = currentWord;
+//   }
+
+//   return words;
+// }
+// console.log(splitWords("The quick brown fox"));
+
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 // B. Part 2: Essay Questions
@@ -372,3 +401,4 @@
         const result = strNum + 7;
         console.log(result); // "1237" (string) - here 7 is coerced to string and concatenated
 */
+
